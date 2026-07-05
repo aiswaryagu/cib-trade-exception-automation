@@ -1,0 +1,21 @@
+Daily CIB Operations Exception Update
+Run: 2026-07-05 21:26
+
+Total trades processed: 2,000
+Total exceptions identified: 806
+Critical exceptions: 445
+High-priority exceptions: 112
+SLA breaches: 452
+Manual review required: 690
+
+Key blockers:
+- 72 trades have no matching settlement record.
+- 294 exceptions relate to invalid client KYC status.
+- 452 exceptions have breached their SLA window.
+
+Next actions:
+- Risk/Control to review KYC-flagged exceptions.
+- Operations to confirm missing settlement records with custodians.
+- Finance Ops to validate outstanding value/currency breaks.
+
+Pipeline status: SUCCESS

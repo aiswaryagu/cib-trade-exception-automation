@@ -1,0 +1,151 @@
+client_id,client_name,kyc_status,risk_rating,onboarding_date
+CL00000,"Rodriguez, Figueroa and Sanchez",valid,Low,2022-03-11
+CL00001,Rhodes PLC,valid,Low,2021-12-07
+CL00002,Johnson-Davis,valid,Low,2022-08-26
+CL00003,"Johnson, Gonzalez and Santos",valid,High,2024-03-09
+CL00004,Cole LLC,expired,Low,2025-06-27
+CL00005,Blake and Sons,incomplete,Medium,2024-12-09
+CL00006,Ramirez-Lewis,valid,Low,2025-04-05
+CL00007,Davis Inc,valid,Low,2023-04-10
+CL00008,Munoz-Roman,valid,High,2025-02-04
+CL00009,"Martinez, Nielsen and Miller",blocked,Low,2022-12-12
+CL00010,"Montgomery, Hensley and Ray",expired,Low,2024-12-21
+CL00011,Stanley LLC,expired,Medium,2026-05-09
+CL00012,Delacruz Group,valid,Medium,2022-11-15
+CL00013,"Flowers, Martin and Kelly",incomplete,Medium,2024-10-20
+CL00014,"Zuniga, Wong and Lynch",valid,Low,2022-05-07
+CL00015,"Sanchez, Ford and Nelson",valid,Medium,2026-01-21
+CL00016,"Hawkins, Cohen and Cameron",valid,Low,2025-04-28
+CL00017,Underwood LLC,valid,Medium,2023-06-24
+CL00018,Clark PLC,valid,Low,2025-10-25
+CL00019,Lewis-Porter,valid,Low,2025-11-09
+CL00020,"Ellis, Baker and Wright",valid,Medium,2024-04-07
+CL00021,Burgess-Patterson,blocked,Medium,2024-05-17
+CL00022,Robinson-Bright,valid,High,2024-01-05
+CL00023,Campos Inc,valid,High,2022-04-04
+CL00024,Conner Group,valid,Medium,2024-06-09
+CL00025,James-Ferrell,valid,High,2024-02-09
+CL00026,"Valencia, Smith and Le",valid,High,2024-11-10
+CL00027,"Potter, Mack and Peterson",blocked,Medium,2022-12-13
+CL00028,Chavez Ltd,incomplete,Low,2025-10-24
+CL00029,Stanton-Gill,valid,Low,2024-01-02
+CL00030,Harrell LLC,valid,Medium,2025-08-24
+CL00031,"Lynch, Hernandez and Farmer",valid,Low,2024-02-28
+CL00032,"Sellers, George and Burns",valid,Medium,2022-01-21
+CL00033,Koch-Decker,valid,Medium,2023-01-07
+CL00034,Allen PLC,valid,Low,2026-03-01
+CL00035,Dennis Inc,valid,Medium,2026-04-26
+CL00036,"Cannon, Anderson and Alvarez",valid,High,2024-03-17
+CL00037,Rose-Obrien,valid,High,2026-04-01
+CL00038,"Campos, Vaughn and Marquez",valid,High,2023-06-20
+CL00039,"Santos, Kim and Holmes",valid,High,2022-02-06
+CL00040,Brown Inc,valid,Low,2024-05-26
+CL00041,Chapman Inc,valid,Medium,2021-11-08
+CL00042,"Brown, Jones and Johnson",valid,High,2023-02-17
+CL00043,"Young, Caldwell and Lewis",expired,Low,2022-02-26
+CL00044,"Johnston, Sanchez and Kennedy",valid,Low,2023-07-05
+CL00045,Davis Group,valid,Low,2023-04-01
+CL00046,Owens-Daniel,valid,Medium,2024-10-26
+CL00047,"Garcia, Powell and Morgan",valid,Low,2025-09-29
+CL00048,Lee PLC,valid,High,2023-09-18
+CL00049,White-Ford,valid,Low,2025-10-22
+CL00050,Ramos PLC,valid,Medium,2021-12-26
+CL00051,"Kidd, Huff and Novak",valid,Low,2026-01-23
+CL00052,Martin Group,valid,Low,2023-11-16
+CL00053,Barrera-Martin,valid,High,2021-07-07
+CL00054,Baker-Bowers,expired,High,2023-09-29
+CL00055,Horton-Cross,valid,High,2025-05-11
+CL00056,"Higgins, Moore and Phillips",incomplete,Medium,2026-04-09
+CL00057,"Fitzgerald, Brown and Edwards",incomplete,Medium,2021-10-02
+CL00058,Shaw-Farrell,valid,Low,2022-04-12
+CL00059,"Miller, Lopez and Larson",valid,High,2024-10-29
+CL00060,Powell PLC,valid,Low,2022-09-19
+CL00061,"Williams, Miller and Sandoval",valid,Low,2024-04-14
+CL00062,Donovan-Harris,valid,High,2025-01-10
+CL00063,Baker and Sons,valid,High,2024-10-23
+CL00064,Bryant-Hickman,valid,High,2026-02-09
+CL00065,Ellis PLC,valid,Medium,2026-05-28
+CL00066,Medina PLC,valid,High,2022-10-23
+CL00067,Ibarra-Suarez,valid,High,2023-04-29
+CL00068,Kim PLC,valid,High,2024-12-19
+CL00069,"Riggs, Roman and Rice",valid,High,2024-10-16
+CL00070,"Evans, Alvarado and Mcmillan",valid,High,2022-03-02
+CL00071,Preston Ltd,expired,Medium,2024-03-24
+CL00072,Campbell-Clark,valid,Low,2023-03-12
+CL00073,"Walters, Baker and Freeman",valid,Medium,2025-12-16
+CL00074,Davis Group,valid,Medium,2025-08-02
+CL00075,Smith and Sons,valid,High,2024-08-21
+CL00076,Martin-Ramos,valid,High,2024-12-23
+CL00077,"Smith, Jones and Ware",valid,High,2025-12-14
+CL00078,"Johnson, Wood and Tran",valid,High,2023-08-15
+CL00079,Parker Inc,valid,High,2025-12-05
+CL00080,Fleming Ltd,valid,High,2022-01-04
+CL00081,"Henson, Russell and Oliver",valid,Low,2022-04-07
+CL00082,Hancock and Sons,valid,Low,2025-11-03
+CL00083,White LLC,expired,High,2025-05-09
+CL00084,Pham-Shields,valid,High,2025-06-29
+CL00085,Moore-Haynes,valid,Medium,2023-05-22
+CL00086,Garrison and Sons,valid,Low,2022-06-27
+CL00087,Bailey-Hoover,valid,Medium,2025-10-16
+CL00088,Johnson and Sons,valid,Low,2023-06-20
+CL00089,Lin-Rasmussen,valid,High,2022-11-17
+CL00090,"Hicks, Frazier and Anthony",valid,Low,2023-02-19
+CL00091,Wilson LLC,valid,Low,2022-05-20
+CL00092,Johnson-Carlson,expired,Low,2023-03-17
+CL00093,Graham-Joyce,valid,High,2022-01-27
+CL00094,"Lee, Williams and Graham",valid,High,2024-01-24
+CL00095,"Mcdaniel, Bentley and Mclaughlin",valid,Medium,2022-06-23
+CL00096,Jones-Beck,valid,High,2023-02-17
+CL00097,Alvarado-Martinez,valid,Low,2025-12-07
+CL00098,"Parker, Ortiz and Powell",expired,High,2022-12-17
+CL00099,Lee Ltd,valid,High,2026-02-17
+CL00100,"Adkins, Thompson and Carroll",valid,Medium,2023-07-03
+CL00101,Torres and Sons,valid,Medium,2023-08-15
+CL00102,"Lawson, Morris and Ramos",valid,Medium,2024-10-30
+CL00103,"Kennedy, Santana and Flynn",valid,Low,2022-05-04
+CL00104,Campbell Ltd,valid,Low,2024-08-14
+CL00105,Davis-Crane,valid,Low,2022-08-30
+CL00106,Walker-Gonzalez,incomplete,High,2021-08-16
+CL00107,Riggs PLC,valid,High,2025-09-07
+CL00108,Gibson Ltd,valid,Low,2024-05-03
+CL00109,"Horton, Snyder and Sanchez",valid,High,2024-09-24
+CL00110,Stafford Inc,valid,Low,2025-05-02
+CL00111,Thompson Ltd,valid,Low,2024-01-20
+CL00112,Grant Inc,valid,Low,2023-10-02
+CL00113,Contreras-Travis,valid,Low,2024-06-08
+CL00114,Salazar-Ball,valid,High,2023-12-28
+CL00115,"Griffin, Moore and Hensley",valid,Low,2023-09-20
+CL00116,Larsen LLC,expired,Low,2025-04-10
+CL00117,"Washington, Allen and Gonzales",incomplete,High,2025-01-06
+CL00118,Nelson LLC,valid,Low,2025-11-24
+CL00119,Taylor and Sons,valid,Medium,2023-05-23
+CL00120,Mccarthy Inc,valid,Low,2023-07-19
+CL00121,Daniels-Perry,valid,High,2022-07-10
+CL00122,Price-Carrillo,valid,Medium,2026-02-28
+CL00123,Gates PLC,valid,Medium,2023-05-18
+CL00124,Bender LLC,valid,High,2025-03-18
+CL00125,Medina-Navarro,valid,High,2025-06-10
+CL00126,Freeman LLC,valid,Low,2023-08-26
+CL00127,Price Ltd,valid,High,2024-11-05
+CL00128,Ramsey-Pittman,valid,Low,2026-01-11
+CL00129,"Ferguson, Meadows and Vargas",valid,Low,2024-10-07
+CL00130,Day and Sons,valid,High,2025-10-08
+CL00131,Williams Group,valid,Low,2023-02-12
+CL00132,Murphy-Juarez,valid,Low,2023-05-16
+CL00133,King-Miller,valid,Medium,2021-08-07
+CL00134,"Williams, Crane and Walker",valid,Low,2021-11-04
+CL00135,"Williams, Johnson and Wright",valid,High,2025-08-20
+CL00136,"Hernandez, Martinez and Caldwell",valid,Low,2024-04-12
+CL00137,Marshall LLC,expired,Low,2025-04-12
+CL00138,Obrien Ltd,valid,Low,2025-01-14
+CL00139,Oconnell Inc,valid,Medium,2024-05-08
+CL00140,Johnston-Odonnell,valid,Medium,2023-05-09
+CL00141,"Gonzalez, Vargas and Rivas",valid,Medium,2022-09-13
+CL00142,"Barton, Jefferson and Burke",valid,Low,2022-02-06
+CL00143,"Patton, Reed and Patterson",valid,Low,2023-04-30
+CL00144,"Holland, Smith and Fisher",valid,Medium,2023-12-01
+CL00145,Yu-Reid,valid,Medium,2025-08-01
+CL00146,"Hernandez, Thompson and Boyd",valid,High,2024-09-14
+CL00147,"Morton, Medina and Webb",expired,High,2023-08-25
+CL00148,"Vargas, Morris and Sanchez",valid,Low,2026-02-07
+CL00149,Keith-Sanchez,valid,Medium,2023-10-17

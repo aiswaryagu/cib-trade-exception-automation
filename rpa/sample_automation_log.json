@@ -1,0 +1,56 @@
+{
+  "run_timestamp": "2026-07-05T21:26:35.205157",
+  "files_checked": [
+    "data/raw/trades.csv",
+    "data/raw/settlements.csv",
+    "data/raw/client_reference.csv",
+    "data/raw/instrument_reference.csv",
+    "data/raw/fx_rates.csv"
+  ],
+  "steps": [
+    {
+      "step": "Reconciliation engine",
+      "script": "src/reconciliation_engine.py",
+      "success": true,
+      "duration_sec": 0.44,
+      "stdout_tail": [
+        "escalated    452",
+        "open         354",
+        "Name: count, dtype: int64"
+      ],
+      "stderr": ""
+    },
+    {
+      "step": "Escalation engine",
+      "script": "src/escalation_engine.py",
+      "success": true,
+      "duration_sec": 0.34,
+      "stdout_tail": [
+        "DUPLICATE_REQUIRES_CONFIRMATION       50",
+        "LATE_WITHIN_1_DAY_NO_VALUE_IMPACT     22",
+        "Name: count, dtype: int64"
+      ],
+      "stderr": ""
+    },
+    {
+      "step": "Load to SQL",
+      "script": "src/load_to_sql.py",
+      "success": true,
+      "duration_sec": 0.48,
+      "stdout_tail": [
+        "Loaded into db/reconciliation.db: 2000 trades, 1978 settlements, 806 exceptions."
+      ],
+      "stderr": ""
+    },
+    {
+      "step": "Report generator",
+      "script": "src/report_generator.py",
+      "success": true,
+      "duration_sec": 0.74,
+      "stdout_tail": [
+        "Report written to reports/daily_exception_report.xlsx"
+      ],
+      "stderr": ""
+    }
+  ]
+}
